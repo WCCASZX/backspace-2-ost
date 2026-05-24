@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BACKSPACE 2 - ORIGINAL SOUNDTRACK</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            /* 背景全屏铺满 窗口缩放永远不变形、全覆盖 */
+            background: url("bg.png") no-repeat center center fixed;
+            background-size: cover;
+            min-height: 100vh;
+            width: 100vw;
+            font-family: "Microsoft Yahei", sans-serif;
+            color: #ffffff;
+        }
+
+        .container {
+            width: 100%;
+            min-height: 100vh;
+            padding: 50px 20px;
+            background-color: rgba(0, 0, 0, 0.65);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 60px;
+            letter-spacing: 3px;
+            text-shadow: 0 0 10px #fff;
+            text-align: center;
+        }
+
+        .ost-list {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            width: 100%;
+            max-width: 850px;
+        }
+
+        .ost-item {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 18px 30px;
+            border-radius: 12px;
+            font-size: 20px;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .ost-item:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-3px);
+        }
+
+        audio {
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>BACKSPACE 2<br>ORIGINAL SOUNDTRACK</h1>
+
+        <div class="ost-list">
+            <div class="ost-item">【BACKSPACE 2】Main Music
+                <audio controls preload="auto">
+                    <source src="B2_Main_Music.mp3" type="audio/mpeg">
+                
+            </div>
+
+            <div class="ost-item">【BACKSPACE 2】Dentist Music
+                <audio controls preload="auto">
+                    <source src="B2_Dentist_Music.mp3" type="audio/mpeg">
+                
+            </div>
+
+            <div class="ost-item">【BACKSPACE 2】Roller Coaster Music
+                <audio controls preload="auto">
+                    <source src="B2_Roller_Coaster_Music.mp3" type="audio/mpeg">
+                
+            </div>
+
+            <div class="ost-item">【BACKSPACE 2】Dream Music
+                <audio controls preload="auto">
+                    <source src="B2_Dream_Music.mp3" type="audio/mpeg">
+                
+            </div>
+
+            <div class="ost-item">【BACKSPACE 2】Safe Room Music
+                <audio controls preload="auto">
+                    <source src="B2_Safe_Room_Music.mp3" type="audio/mpeg">
+                
+            </div>
+
+            <div class="ost-item">【BACKSPACE 2】Ending Music
+                <audio controls preload="auto">
+                    <source src="B2_Ending_Music.mp3" type="audio/mpeg">
+                
+            </div>
+
+            <div class="ost-item">【BACKSPACE 2】PennyByte's Song
+                <audio controls preload="auto">
+                    <source src="B2_PennyByte_Song.mp3" type="audio/mpeg">
+                
+            </div>
+
+            <div class="ost-item">【BACKSPACE】Main Music
+                <audio controls preload="auto">
+                    <source src="B1_Main_Music.mp3" type="audio/mpeg">
+                
+            </div>
+        </div>
+    </div>
+</body>
+</html>
